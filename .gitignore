@@ -1,0 +1,12 @@
+# Build artifacts
+*.bin
+*.img
+*.iso
+
+# NASM portable
+nasm-2.16.03/
+nasm.zip
+
+# Python cache
+__pycache__/
+*.pyc
